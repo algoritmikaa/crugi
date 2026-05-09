@@ -1,0 +1,17 @@
+body { margin: 0; overflow: hidden; background: #000; font-family: 'Segoe UI', sans-serif; }
+#ui { 
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
+    text-align: center; z-index: 100; background: rgba(0,0,0,0.95); 
+    padding: 40px; border: 2px solid #333; border-radius: 10px; color: #fff; 
+}
+.menu { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
+button { 
+    padding: 12px; background: #111; border: 1px solid #555; color: #00f2ff; 
+    cursor: pointer; font-size: 1.2rem; transition: 0.2s; 
+}
+button:hover { background: #222; border-color: #00f2ff; box-shadow: 0 0 15px rgba(0,242,255,0.3); }
+#stats { 
+    position: absolute; top: 20px; left: 20px; font-size: 20px; 
+    display: flex; gap: 40px; pointer-events: none; z-index: 50; color: #fff;
+}
+canvas { display: block; background: #000; } /* Фон теперь чистый черный */
