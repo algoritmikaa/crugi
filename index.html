@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Survivor: Clean & Deadly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <h1 id="gameTitle">NEON SURVIVOR</h1>
+        <div class="menu">
+            <button onclick="startGame('solo')">Выживание (1 игрок)</button>
+            <button onclick="startGame('coop')">Выживание (2 игрока)</button>
+            <button onclick="startGame('pvp')">Дуэль (1 на 1)</button>
+        </div>
+        <p id="msg">P1: WASD + Mouse | P2: Arrows + Num 8462</p>
+    </div>
+    <div id="stats"></div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
